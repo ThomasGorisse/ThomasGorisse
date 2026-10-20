@@ -1,6 +1,6 @@
 ### Thomas Gorisse
 
-**Lead Software Engineer · AI agents for software delivery · Creator of SceneView**\
+**Mobile SDKs and the AI agent pipeline behind them · Creator of SceneView, open-source 3D & AR**\
 Nantes, France · [thomasgorisse.github.io](https://thomasgorisse.github.io)
 
 I build mobile SDKs with AI agents, and the agent systems that build them. Agents implement, test and review; I own the architecture, the contracts and the quality gates.
@@ -15,7 +15,7 @@ I build mobile SDKs with AI agents, and the agent systems that build them. Agent
 
 #### SceneView
 
-[**sceneview/sceneview**](https://github.com/sceneview/sceneview) is the open-source 3D & AR SDK I created for Jetpack Compose, SwiftUI and the web, with Flutter and React Native bridges. It is built on Filament and ARCore on Android and on RealityKit on Apple platforms. It gets about 2M downloads a year on Maven Central, from 1,100+ companies. It is also written for AI assistants, with an MCP server, `AGENTS.md` and `llms.txt`.
+[**sceneview/sceneview**](https://github.com/sceneview/sceneview) is the open-source 3D & AR SDK I created for Jetpack Compose, SwiftUI and the web, with Flutter and React Native bridges. It is built on Filament and ARCore on Android and on RealityKit on Apple platforms. It has more than 1,300 stars on GitHub, and over 500 public repositories declare it as a dependency. It is also written for AI assistants, with an MCP server, `AGENTS.md` and `llms.txt`.
 
 → [Docs & live demos](https://sceneview.github.io)
 
