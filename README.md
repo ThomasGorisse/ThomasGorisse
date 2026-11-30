@@ -1,90 +1,51 @@
-<p align="center">
-  <a href="https://thomasgorisse.github.io/">
-    <img src="assets/banner.png" alt="Thomas Gorisse — Spatial 3D & AR · Multi-Agent Mobile SDKs · Creator of SceneView (Apache 2.0)" width="100%">
-  </a>
-</p>
+<a href="https://thomasgorisse.github.io/">
+  <img src="assets/banner.png" alt="Thomas Gorisse. Mobile SDKs and the AI agent pipeline behind them · Creator of SceneView, open-source 3D & AR. A sideboard, a camera and a plant: one still life for four tools, Render, Create, Measure and Sell." width="100%">
+</a>
 
-<p align="center">
-  <a href="https://thomasgorisse.github.io/"><img src="https://img.shields.io/badge/Website-thomasgorisse.github.io-0f172a?style=flat-square&logo=googlechrome&logoColor=93c5fd" alt="Website thomasgorisse.github.io"></a>
-  <a href="https://github.com/sceneview/sceneview"><img src="https://img.shields.io/github/stars/sceneview/sceneview?style=flat-square&label=SceneView%20Stars&color=eab308&logo=github" alt="SceneView GitHub Stars"></a>
-  <a href="https://www.linkedin.com/in/thomas-gorisse/"><img src="https://img.shields.io/badge/LinkedIn-thomas--gorisse-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://www.youtube.com/@thomasgorisse"><img src="https://img.shields.io/badge/YouTube-%40thomasgorisse-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"></a>
-  <a href="https://x.com/thomas_gorisse"><img src="https://img.shields.io/badge/X-%40thomas__gorisse-111827?style=flat-square&logo=x&logoColor=white" alt="X"></a>
-</p>
+**Mobile SDKs and the AI agent pipeline behind them · Creator of SceneView, open-source 3D & AR**<br>
+Nantes, France · [thomasgorisse.github.io](https://thomasgorisse.github.io/) · [LinkedIn](https://www.linkedin.com/in/thomas-gorisse/) · [YouTube](https://www.youtube.com/@thomasgorisse) · [X](https://x.com/thomas_gorisse)
 
-### Thomas Gorisse
+I build SceneView, an open-source 3D and AR SDK for Android, and a few tools around it. Coding agents do much of the implementing, the on-device checks and the code review. I own the architecture, the API and the bar a change has to clear.
 
-**Mobile SDKs and the AI agent pipeline behind them · Creator of SceneView, open-source 3D & AR**\
-Nantes, France · [thomasgorisse.github.io](https://thomasgorisse.github.io/)
+### One scene, four tools
 
-I build cross-platform mobile SDKs and the multi-agent engineering pipelines behind them. Coding agents implement, run on-device verification, and execute independent code reviews across **Gemini / Antigravity**, **Cursor**, **GitHub Copilot**, **Codex**, and **Claude Code** — while I own the architecture, API contracts, and quality gates.
-
----
-
-### Featured Live Showcases & Apps
+On my site, the four tools share one still life: a sideboard, a camera and a plant. Each one does something different with it.
 
 <table>
   <tr>
-    <td width="92" align="center">
-      <a href="https://thomasgorisse.github.io/arcamera/dragon/">
-        <img src="https://thomasgorisse.github.io/arcamera/dragon-poster.jpg" width="68" alt="Living AR Dragon showcase">
-      </a>
-    </td>
-    <td>
-      <strong><a href="https://thomasgorisse.github.io/arcamera/dragon/">Living AR Dragon × AI Showcase</a></strong><br>
-      Real 1:1 ARCore + Filament floor anchor with ground shadows, brought to life directly in the room.<br>
-      <a href="https://thomasgorisse.github.io/arcamera/dragon/">Watch Live Showcase</a> · <a href="https://github.com/sceneview/sceneview">Built with SceneView</a>
-    </td>
+    <td width="72" align="center"><a href="https://thomasgorisse.github.io/#sceneview"><img src="https://thomasgorisse.github.io/assets/hub-2026-media/icons/sceneview.png" width="48" height="48" alt="SceneView"></a></td>
+    <td><strong><a href="https://github.com/sceneview/sceneview">SceneView</a></strong> · <em>Render</em><br>
+      Filament rendering and ARCore placement, written as plain Jetpack Compose code. Apache 2.0.<br>
+      <a href="https://sceneview.github.io/">Docs</a> · <a href="https://github.com/sceneview/sceneview">Source</a> · Demo app on <a href="https://play.google.com/store/apps/details?id=io.github.sceneview.demo">Google Play</a> and the <a href="https://apps.apple.com/app/id6761329763">App Store</a></td>
   </tr>
   <tr>
-    <td width="92" align="center">
-      <a href="https://thomasgorisse.github.io/arcamera/">
-        <img src="https://thomasgorisse.github.io/assets/apps/3d-ar-model-viewer.png" width="68" height="68" alt="3D AR Viewer icon">
-      </a>
-    </td>
-    <td>
-      <strong><a href="https://thomasgorisse.github.io/arcamera/">3D AR Viewer: AI Model Maker</a></strong> · <code>Android · iOS</code><br>
-      Inspect <code>.glb</code>, <code>.gltf</code>, <code>.stl</code>, <code>.obj</code>, <code>.ply</code>, and <code>.3mf</code> models — or turn a photo into a 3D model — and place them in your room at true 1:1 scale.<br>
-      <a href="https://thomasgorisse.github.io/arcamera/">Web Inspector</a> · <a href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.arcamera">Google Play</a> · <a href="https://apps.apple.com/us/app/3d-ar-viewer-ai-model-maker/id6790808866">App Store</a>
-    </td>
+    <td width="72" align="center"><a href="https://thomasgorisse.github.io/#armv"><img src="https://thomasgorisse.github.io/assets/hub-2026-media/icons/armv.png" width="48" height="48" alt="3D AR Viewer"></a></td>
+    <td><strong><a href="https://thomasgorisse.github.io/#armv">3D AR Viewer</a></strong> · <em>Create</em><br>
+      Turn a photo into a 3D model, or open a GLB, STL, OBJ or PLY file, then place it in the room at real size.<br>
+      <a href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.arcamera">Google Play</a> · <a href="https://apps.apple.com/app/id6790808866">App Store</a> · <a href="https://thomasgorisse.github.io/arcamera/">Real-size inspector in the browser</a></td>
   </tr>
   <tr>
-    <td width="92" align="center">
-      <a href="https://thomasgorisse.github.io/willitfit/">
-        <img src="https://thomasgorisse.github.io/assets/apps/will-it-fit.png" width="68" height="68" alt="Will It Fit icon">
-      </a>
-    </td>
-    <td>
-      <strong><a href="https://thomasgorisse.github.io/willitfit/">Will It Fit: Furniture in AR</a></strong> · <code>Android</code><br>
-      Verify whether a sofa, wardrobe, desk, or appliance clears a doorway, 90° hallway turn, elevator, or car boot in real 3D and AR.<br>
-      <a href="https://thomasgorisse.github.io/willitfit/">3D Web Calculator</a> · <a href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit">Google Play</a>
-    </td>
+    <td width="72" align="center"><a href="https://thomasgorisse.github.io/#willitfit"><img src="https://thomasgorisse.github.io/assets/hub-2026-media/icons/willitfit.png" width="48" height="48" alt="Will It Fit"></a></td>
+    <td><strong><a href="https://github.com/ThomasGorisse/will-it-fit">Will It Fit</a></strong> · <em>Measure</em><br>
+      Check that a sofa, a wardrobe or a fridge goes through the door, round the hallway or into the car boot before you carry it.<br>
+      <a href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit">Google Play</a> · <a href="https://thomasgorisse.github.io/willitfit/">Fit checker in the browser</a></td>
   </tr>
   <tr>
-    <td width="92" align="center">
-      <a href="https://sceneview.github.io/">
-        <img src="https://thomasgorisse.github.io/assets/apps/sceneview-demo.png" width="68" height="68" alt="SceneView Demo icon">
-      </a>
-    </td>
-    <td>
-      <strong><a href="https://sceneview.github.io/">SceneView Demo: 3D &amp; AR SDK</a></strong> · <code>Android · iOS</code><br>
-      Live 3D and augmented-reality showcase scenes on your phone, each linked directly to its open-source Compose implementation.<br>
-      <a href="https://sceneview.github.io/">Docs &amp; Web Demo</a> · <a href="https://play.google.com/store/apps/details?id=io.github.sceneview.demo">Google Play</a> · <a href="https://apps.apple.com/us/app/sceneview-demo-3d-ar-sdk/id6761329763">App Store</a>
-    </td>
+    <td width="72" align="center"><a href="https://thomasgorisse.github.io/#shopify"><img src="https://thomasgorisse.github.io/assets/hub-2026-media/icons/shopify3d.svg" width="48" height="48" alt="Shopify 3D"></a></td>
+    <td><strong><a href="https://sceneview.github.io/shopify/">Shopify 3D</a></strong> · <em>Sell</em><br>
+      Product pages in 3D and AR from one product photo, with AR that also works on Android.<br>
+      <a href="https://sceneview.github.io/shopify/">How it works</a></td>
   </tr>
 </table>
 
----
+### Open source
 
-### Open Source — SceneView
+[**sceneview/sceneview**](https://github.com/sceneview/sceneview) is declarative 3D and AR for Jetpack Compose (Filament and ARCore), the web (Filament.js and WebXR) and Compose Multiplatform. It has more than 1,300 stars on GitHub, and over 500 public repositories declare it as a dependency.
 
-[**sceneview/sceneview**](https://github.com/sceneview/sceneview) is an **Apache 2.0** declarative 3D & AR SDK for **Jetpack Compose** (`Filament` + `ARCore`), **Web** (`Filament.js` + `WebXR`), and **Compose Multiplatform**.
+It is written to be used by coding agents as much as by people: an MCP server (`npx -y sceneview-mcp`), an [`AGENTS.md`](https://github.com/sceneview/sceneview/blob/main/AGENTS.md) and an [`llms.txt`](https://sceneview.github.io/llms.txt), so Gemini, Cursor, Copilot, Codex or Claude Code have the current API in front of them instead of guessing it.
 
-- **Adoption**: **More than 1,300 stars on GitHub**, and **over 500 public repositories declare it as a dependency** — shipped in production apps including Volkswagen, Audi, Porsche, CUPRA, Philips Hue, IKEA, Medal, Bitkey, Meshtastic, and Wikiloc.
-- **AI-ready developer experience**: Tool-agnostic by design, shipping a standard MCP server (`npx -y sceneview-mcp`), [`AGENTS.md`](https://github.com/sceneview/sceneview/blob/main/AGENTS.md), and [`llms.txt`](https://sceneview.github.io/llms.txt) so any coding assistant (Gemini / Antigravity, Cursor, GitHub Copilot, Codex, Claude Code) generates valid SceneView code on the first try.
+Upstream work it stands on:
 
-#### Upstream & Foundation Contributions
-
-- [**Sceneform Maintained**](https://github.com/sceneview/sceneform-android) — kept Google's archived Sceneform alive on Filament and modern ARCore; evolved into SceneView (now archived).
-- [**Google Filament**](https://github.com/google/filament/pulls?q=is%3Apr+is%3Amerged+author%3AThomasGorisse) — merged fixes and JNI APIs upstream in Google's real-time PBR renderer.
-- [**kotlin-math**](https://github.com/romainguy/kotlin-math/pulls?q=is%3Apr+is%3Amerged+author%3AThomasGorisse) — merged quaternion, interpolation, and graphics math utilities used across SceneView.
+- [**Sceneform Maintained**](https://github.com/sceneview/sceneform-android) kept Google's archived Sceneform running on Filament and current ARCore, and grew into SceneView. It is now archived.
+- [**Google Filament**](https://github.com/google/filament/pulls?q=is%3Apr+is%3Amerged+author%3AThomasGorisse): merged fixes and JNI APIs in Google's real-time PBR renderer.
+- [**kotlin-math**](https://github.com/romainguy/kotlin-math/pulls?q=is%3Apr+is%3Amerged+author%3AThomasGorisse): merged quaternion, interpolation and graphics math used across SceneView.
