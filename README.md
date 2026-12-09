@@ -16,7 +16,7 @@ On my site, the four tools share one still life: a sideboard, a camera and a pla
     <td width="72" align="center"><a href="https://thomasgorisse.github.io/#sceneview"><img src="https://thomasgorisse.github.io/assets/hub-2026-media/icons/sceneview.png" width="48" height="48" alt="SceneView"></a></td>
     <td><strong><a href="https://github.com/sceneview/sceneview">SceneView</a></strong> · <em>Render</em><br>
       Filament rendering and ARCore placement, written as plain Jetpack Compose code. Apache 2.0.<br>
-      <a href="https://sceneview.github.io/">Docs</a> · <a href="https://github.com/sceneview/sceneview">Source</a> · Demo app on <a href="https://play.google.com/store/apps/details?id=io.github.sceneview.demo">Google Play</a> and the <a href="https://apps.apple.com/app/id6761329763">App Store</a></td>
+      <a href="https://sceneview.github.io/">Docs</a> · <a href="https://github.com/sceneview/sceneview">Source</a> · Demo app on <a href="https://play.google.com/store/apps/details?id=io.github.sceneview.demo">Google Play</a> and <a href="https://sceneview.dev/web-demo/">in the browser</a></td>
   </tr>
   <tr>
     <td width="72" align="center"><a href="https://thomasgorisse.github.io/#armv"><img src="https://thomasgorisse.github.io/assets/hub-2026-media/icons/armv.png" width="48" height="48" alt="3D AR Viewer"></a></td>
@@ -28,7 +28,7 @@ On my site, the four tools share one still life: a sideboard, a camera and a pla
     <td width="72" align="center"><a href="https://thomasgorisse.github.io/#willitfit"><img src="https://thomasgorisse.github.io/assets/hub-2026-media/icons/willitfit.png" width="48" height="48" alt="Will It Fit"></a></td>
     <td><strong><a href="https://github.com/ThomasGorisse/will-it-fit">Will It Fit</a></strong> · <em>Measure</em><br>
       Check that a sofa, a wardrobe or a fridge goes through the door, round the hallway or into the car boot before you carry it.<br>
-      <a href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit">Google Play</a> · <a href="https://thomasgorisse.github.io/willitfit/">Fit checker in the browser</a></td>
+      <a href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit">Google Play</a> · <a href="https://apps.apple.com/app/id6843017159">App Store</a> · <a href="https://thomasgorisse.github.io/willitfit/">Fit checker in the browser</a></td>
   </tr>
   <tr>
     <td width="72" align="center"><a href="https://thomasgorisse.github.io/#shopify"><img src="https://thomasgorisse.github.io/assets/hub-2026-media/icons/shopify3d.svg" width="48" height="48" alt="Shopify 3D"></a></td>
@@ -46,6 +46,6 @@ It is written to be used by coding agents as much as by people: an MCP server (`
 
 Upstream work it stands on:
 
-- [**Sceneform Maintained**](https://github.com/sceneview/sceneform-android) kept Google's archived Sceneform running on Filament and current ARCore, and grew into SceneView. It is now archived.
+- [**Sceneform Maintained**](https://github.com/sceneview/sceneform-android) kept Google's archived Sceneform running on Filament and current ARCore, and grew into SceneView. It now gets maintenance releases only: 1.24.0 (November 2026) adds 16 KB page sizes.
 - [**Google Filament**](https://github.com/google/filament/pulls?q=is%3Apr+is%3Amerged+author%3AThomasGorisse): merged fixes and JNI APIs in Google's real-time PBR renderer.
 - [**kotlin-math**](https://github.com/romainguy/kotlin-math/pulls?q=is%3Apr+is%3Amerged+author%3AThomasGorisse): merged quaternion, interpolation and graphics math used across SceneView.
